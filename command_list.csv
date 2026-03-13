@@ -1,0 +1,64 @@
+    1  git config --global user.name Oksana Lebedieva
+    2  git config --global email udod.ksywa@gmail.com
+    3  cd
+    4  text_ignore.txt 
+    5  git status
+    6  cd
+    7   text_ignore.txt (touch)
+    8  clear
+    9  cd/GitGit
+   10  cd C:/GitGit
+   11  cd:/GitGit
+   12  cd Desktop:/GitGit
+   13  cd c:/
+   14  cd c:/Git
+   15  clear
+   16  git config --global --list
+   17  git clone https://github.com/udodksywa-web/HW_10.git
+   18  clear
+   19  cd
+   20  cd Git
+   21  clear
+   22  cd
+   23  touch text_ignore.txt 
+   24  notepad file.txt .gitignore
+   25  notepad file.txt
+   26  git config --global --list
+   27  cd/Git
+   28  cd:/Git
+   29  touch text_ignore.txt
+   30  nano  .gitignore
+   31  git status
+   32  git add text_ignore.txt
+   33  git status
+   34   nano .gitignore
+   35  git status
+   36  git add text_ignore.txt
+   37  cd:/c/Git/HW_10
+   38  cd/c/Git/HW_10
+   39  cd C:/Git/HW_10
+   40  touch text_ignore.txt
+   41   nano .gitignore
+   42  git status
+   43  git add .
+   44  git status
+   45  git commit -m "Added file text_ignore.txt and updated .gitignore"
+   46  touch main_test.txt
+   47  git add .
+   48  git status
+   49  git commit -m "main_test.txt"
+   50  git checkout -b developer
+   51  touch develop_test.txt
+   52  git add .
+   53  git status
+   54   git commit -m "Added file develop_test.txt"
+   55  nano develop_test.txt
+   56  git status
+   57   git add .
+   58   git commit -m "Updated file develop_test.txt"
+   59  git checkout <main>
+   60   git checkout main
+   61  git merge
+   62  git merge develop
+   63  git log
+   64   history > command_list.csv
